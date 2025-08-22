@@ -1,0 +1,10 @@
+cmake
+dlib
+face-recognition
+face-recognition-models
+numpy
+opencv-python
+gspread
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
